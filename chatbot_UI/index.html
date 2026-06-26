@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindEase AI — Support Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="blur-circle circle-1"></div>
+    <div class="blur-circle circle-2"></div>
+
+    <div class="chat-wrapper">
+        <header class="chat-header">
+            <div class="brand">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 22C12 22 20 18 20 12C20 6 12 2 12 2C12 2 4 6 4 12C4 18 12 22 12 22Z" fill="#4A90E2" fill-opacity="0.15" stroke="#4A90E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M12 6V18M12 6C10.5 8.5 7 10 4 10M12 6C13.5 8.5 17 10 20 10M12 18C10.5 15.5 7 14 4 14M12 18C13.5 15.5 17 14 20 14" stroke="#4A90E2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <h1>MindEase AI</h1>
+                    <span id="status-badge" class="badge">General Chat Mode</span>
+                </div>
+            </div>
+
+            <div class="toggle-control">
+                <span class="toggle-label active" id="lbl-general">General</span>
+                <label class="switch">
+                    <input type="checkbox" id="mode-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="toggle-label" id="lbl-doc">Doc Search</span>
+            </div>
+        </header>
+
+        <div class="chat-body" id="chat-messages">
+            <div class="msg-row bot">
+                <div class="bubble">
+                    Hello! I'm here to listen. How are you feeling today?
+                </div>
+            </div>
+        </div>
+
+        <footer class="chat-footer">
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+                <button id="send-btn" aria-label="Send message">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>

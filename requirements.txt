@@ -1,0 +1,21 @@
+# LLM Orchestration & Frameworks
+langchain
+llama-index
+haystack-ai
+
+# Autonomous Agents
+autogpt
+babyagi
+
+# API & Web Server
+fastapi
+uvicorn
+
+# HTTP Clients & Utilities
+requests
+python-dotenv
+
+# Model Providers
+mistralai
+langchain-mistralai
+llama-index-llms-mistralai
